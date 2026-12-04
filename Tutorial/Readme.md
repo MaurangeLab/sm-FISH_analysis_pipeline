@@ -5,10 +5,11 @@ In this section, you will be able to try the pipeline with a stack that we teste
 
 First, follow the steps in the "installation" part of the introduction readme.
 
-To start trying the pipeline, go to https://drive.google.com/drive/folders/1ba1tU4iCUwcuiVIrBzaxO-MjkPu-qOHU?usp=sharing and get the "Miranda2" cellpose model, and one of the two spots segmentation models : linknet-vgg16-sigmoid-0.h5 (Epyseg model) or the "New" folder which is a Spotiflow model. Given that the two of these are equivalent in terms of accuracy, I would suggest using the Spotiflow model as it is taking a couple minutes compared to 20min for the Epyseg model. Then, get the test stack, "test_stack.tif". 
+To start trying the pipeline, go to https://drive.google.com/drive/folders/1ba1tU4iCUwcuiVIrBzaxO-MjkPu-qOHU?usp=sharing and get the "Miranda2" cellpose model, and one of the two spots segmentation models : linknet-vgg16-sigmoid-0.h5 (Epyseg model) or the "New" folder which is a Spotiflow model. Given that the two of these are equivalent in terms of accuracy, I would suggest using the Spotiflow model as it is taking a couple minutes compared to 20min for the Epyseg model. Drag and drop the Miranda and spot segmentation models in the right panels of the Models section in the parameters. Then, get the test stack, "test_stack.tif" and drag and drop it in the files to analyze section. This stack is crop of a confocal image of a drosophila larvae brain lobe. 
 
-Follow the steps in the "How to use it ?" part of the introduction readme :
-- The first channel ("0") 
+Follow the steps in the "How to use it ?" part of the introduction readme, knowing that the channels are organized as follows :
+- The first channel ("0") is the DAPI. Cannot be segmented by Miranda model, you still can run a protein of interest analysis.
+- The second channel ("1") is 
 
 
 It means that every part of the code (that are described more precisely at the end of the introduction readme) has gone well. The "Gaussian recognition reliability : 100%" means that, trying with 200 different random seed, we found the same gaussians every time. However it does not mean that every cell type has been perfectly estimated.

@@ -83,6 +83,8 @@ Using smFISH, most quantification methods use the mean image of a single mRNA to
 
 **Relative comparison :**
 
+In some cases (e.g. using an intronic probe), you might not get spots from single, isolated mRNA molecules. Still, you need to normalize your data. The relative comparison method is dedicated to that situation : it asks for a cell type of reference from which every spots will serve as a comparative to your spots of interest. For exemple, if you are interested in the spots from a cell population of type 1, then you could compare these spots to spots from type 2 cells. More information on how to set parameters can be found in the GUI by leaving your mouse on an object.
+
 ## What to expect from the analysis ?
 
 This pipeline produces several files, named after the following convention :
